@@ -1,0 +1,9 @@
+{
+  "name": "tasker-validation-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Placeholder repository for TestNeo PR validation against Tasker UI",
+  "scripts": {
+    "test": "node --test"
+  }
+}
