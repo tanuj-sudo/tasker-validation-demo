@@ -10,3 +10,4 @@ export function runSmokeChecks(): boolean {
   const doneTasks = filterTasksByStatus(homeTasks, "completed");
   return homeTasks.length === 2 && doneTasks.length === 1;
 }
+# this is check demo for release readfyness
